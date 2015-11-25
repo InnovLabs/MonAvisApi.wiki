@@ -5,6 +5,7 @@ Welcome to the MonAvisApi wiki!
  Ce document à pour but de vous permettre d'utiliser le webservice MonAvisApi
 * Le point d'entrée de l'api c'est : index.php/ bien-sûr en utilisant le path : MonAvisApi/
  1. Le module **ENTREPRISE**
+        _### Requête GET_
      * entreprises :  accéder à toutes les entreprises enregistrées en base
      * entreprises/id :  accéder à une entreprise via son identifiant
      * entreprises/categorie/id : accéder aux selon une catégorie par son identifiant(identifiant de la catégorie)
