@@ -12,3 +12,7 @@ Welcome to the MonAvisApi wiki!
  2. Le module CATEGORIE
      * categories : accéder à toutes les catégories enregistrées en base
      * categories/id : accéder à une catégorie via son identifiant
+ 3. Le module SERVICE
+     * services :  accéder à tous les services enregistrées en base
+     * services/id : accéder à un service via son identifiant
+     * services/entreprise/id : accéder aux services d'une entreprise par son identifiant 
