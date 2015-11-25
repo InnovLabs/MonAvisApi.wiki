@@ -8,4 +8,4 @@ Welcome to the MonAvisApi wiki!
      * entreprises :  accéder à toutes les entreprises enregistrées en base
      * entreprises/id :  accéder à une entreprise via son identifiant
      * entreprises/categorie/id : accéder aux selon une catégorie par son identifiant(identifiant de la catégorie)
-     * entreprises/notes/id : accéder à la note d'une 
+     * entreprises/notes/id : accéder à la note d'une entreprise via son identifiant
