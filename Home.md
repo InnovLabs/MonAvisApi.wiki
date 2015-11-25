@@ -15,4 +15,18 @@ Welcome to the MonAvisApi wiki!
  3. Le module **SERVICE**
      * services :  accéder à tous les services enregistrées en base
      * services/id : accéder à un service via son identifiant
-     * services/entreprise/id : accéder aux services d'une entreprise par son identifiant 
+     * services/entreprise/id : accéder aux services d'une entreprise par son identifiant
+ 4. Le module **AVIS**
+     * avis :  accéder à tous les avis enregistrés en base
+     * avis/service/id :  accéder à un service par son identifiant
+     * avis/user/id :  accéder aux avis publiés par un user
+ 5. Le module **COMMENTAIRES**
+     * commentaire : accéder à tous commentaires enregistrés en base
+     * commentaires/id : accéder à un commentaire par son identifiant
+     * commentaires/avis/id : accéder aux commentaires concernant par un avis(identifiant de l'avis)
+     * commentaires/user/id : accéder aux commentaires postés par un user
+ 6. Le module **USERS**
+     * users :  accéder à tous les utilisateurs enregistrés en base
+     * users/id :  accéder à un user via son identifiant
+     * users/reputations/id : accéder à la réputation d'un user (like,unLike)
+     * users/
